@@ -1,5 +1,18 @@
 TreE-Book é baseada em Microservices, garantindo escalabilidade, desacoplamento e facilidade de manutenção. A comunicação entre os serviços é majoritariamente síncrona via REST (OpenFeign), centralizada por um API Gateway.
 
+## Padrões Implementados
+
+1. **API Gateway Pattern** - Ponto único de entrada
+2. **Service Discovery** - Registro automático de serviços
+3. **Circuit Breaker** - Resiliência em comunicação entre serviços
+4. **Distributed Tracing** - Rastreamento de requisições
+5. **Centralized Configuration** - Configuração externa
+6. **Database per Service** - Isolamento de dados
+7. **JWT Authentication** - Autenticação stateless
+8. **CQRS** - Separação de comandos e consultas
+9. **Cache-Aside** - Cache para otimização de performance
+10. **Observability** - Métricas, logs e traces centralizados
+
 ## Componentes do Sistema
 O backend é composto pelos seguintes serviços independentes:
 

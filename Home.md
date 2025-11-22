@@ -13,4 +13,4 @@ Aqui na nossa Página Inicial, Aborta a documentação do TreeE-Booke links para
 [Changelogs](https://github.com/aula-projeto-4o-semestre/TreE-Book/wiki/Changelog)
 
 ## API e Integrações
-[API e Integrações]()
+[API e Integrações](https://github.com/aula-projeto-4o-semestre/TreE-Book/wiki/API-e-Integra%C3%A7%C3%B5es)

@@ -68,24 +68,37 @@ O backend é composto pelos seguintes serviços independentes:
 
 
 ## Backend:
-- Linguagem: Java 21 ou 17
+- **Java 21** - Linguagem de programação
+- **Spring Boot 3.4.3/3.5.x** - Framework principal
+- **Spring Cloud 2024.0.0/2025.0.0** - Ferramentas para microserviços
+- **Maven** - Gerenciamento de dependências
 
-- Framework Principal: Spring Boot 3.x
+### Banco de Dados
+- **PostgreSQL 16** - Banco de dados relacional
+- **Spring Data JPA** - Abstração de persistência
+- **Flyway** - Migração e versionamento de banco
 
-- Arquitetura de Nuvem: Spring Cloud (Gateway, Netflix Eureka, Config, OpenFeign)
+### Segurança
+- **Spring Security** - Framework de segurança
+- **JWT (JSON Web Token)** - Autenticação stateless
+- **BCrypt** - Criptografia de senhas
 
-- Segurança: Spring Security, JWT (JSON Web Token)
+### Comunicação entre Serviços
+- **OpenFeign** - Cliente HTTP declarativo
+- **Netflix Eureka** - Service Discovery
+- **Spring Cloud Gateway** - API Gateway
 
-- Resiliência: Resilience4j (Circuit Breaker)
+### Resiliência e Performance
+- **Resilience4j** - Circuit Breaker
+- **Caffeine Cache** - Cache em memória
+- **Spring Cache** - Abstração de cache
 
-- Cache: Caffeine Cache
-
-## Banco de Dados:
-- SGBD: PostgreSQL
-
-- Versionamento de Banco: Flyway Migration
-
-- ORM: Hibernate / Spring Data JPA
+### Observabilidade e Monitoramento
+- **Micrometer** - Métricas de aplicação
+- **Prometheus** - Coleta de métricas
+- **Zipkin** - Distributed tracing
+- **Grafana** - Visualização de métricas
+- **Loki + Promtail** - Agregação de logs
 
 ## Frontend:
 - Framework: React Native (Expo)

@@ -1,4 +1,4 @@
-# O que ele permite?s
+# O que ele permite?
 
 - O sistema deve permitir que o usuário autentique suas credenciais.
 

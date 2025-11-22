@@ -8,3 +8,6 @@ Aqui na nossa Página Inicial, Aborta a documentação do TreeE-Booke links para
 
 ## Funcionalidades do Software
 [Funcionalidades do Software](https://github.com/aula-projeto-4o-semestre/TreE-Book/wiki/Funcionalidades)
+
+## Changelogs
+[Changelogs]()

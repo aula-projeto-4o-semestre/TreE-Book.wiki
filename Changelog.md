@@ -2,9 +2,9 @@
 - Aqui fica o registro de todas as alterações feitas no software por versão, com descrições das funcionalidades adicionadas, removidas ou modificadas.
 
 ## Versões
-- Versão 3.0.0 = 21/11/2025
-- Versão 2.0.0 = 15/11/2025
-- Versão 1.0.0 = 28/09/2025
+- Versão 3.0.0 = Nov/2025
+- Versão 2.0.0 = Nov/2025
+- Versão 1.0.0 = Set/2025
 
 # Versão 3.0.0 - Back-End
 ## Inventory-Service e Bookmarks

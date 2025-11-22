@@ -2,9 +2,15 @@
 - Aqui fica o registro de todas as alterações feitas no software por versão, com descrições das funcionalidades adicionadas, removidas ou modificadas.
 
 ## Versões
+- Versão 4.0.0 = Nov/2025
 - Versão 3.0.0 = Nov/2025
 - Versão 2.0.0 = Nov/2025
 - Versão 1.0.0 = Set/2025
+
+# Versão 4.0.0 - Back-End
+
+- Cart-Service adicionado
+- Implementado get no currency-service ('/ws/currency/prefered-currency') que retorna currency do usuário, podendo ser alterado em auth-service ('auth/prefered-currency/{userId}/{currency}
 
 # Versão 3.0.0 - Back-End
 ## Inventory-Service e Bookmarks

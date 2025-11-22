@@ -20,3 +20,6 @@ Aqui na nossa Página Inicial, Aborta a documentação do TreeE-Booke links para
 
 ## Arquitetura do Serviço
 [Arquitetura do Serviço](https://github.com/aula-projeto-4o-semestre/TreE-Book/wiki/Arquitetura-do-Servi%C3%A7os)
+
+## Executando a Aplicação
+[Executando a Aplicação](https://github.com/aula-projeto-4o-semestre/TreE-Book/wiki/Executando-a-Aplica%C3%A7%C3%A3o)

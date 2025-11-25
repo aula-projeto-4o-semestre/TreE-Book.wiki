@@ -62,7 +62,12 @@ O backend é composto pelos seguintes serviços independentes:
 - **Banco:** db_order (PostgreSQL)
 - **Integrações:** Product Service, Currency Service
 
-### 10. Greeting Service
+### 10. Review Service
+- **Função:** Serviço de avaliação
+- **Banco:** db_review (PostgreSQL)
+- **Integrações:** Review Service
+
+### 11. Greeting Service
 - **Função:** Serviço de exemplo/demonstração
 - **Tecnologia:** Spring Cloud Config Client
 

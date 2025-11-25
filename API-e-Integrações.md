@@ -441,3 +441,76 @@ curl -X GET "http://localhost:8765/ws/orders/USD?page=0&size=5" \
 ```
 
 ---
+
+
+### Review Service (Porta 8500)
+
+### 1. Listar Avaliações
+- **Método HTTP:** GET
+- **URL:** `/reviews/{productId}`
+- **Descrição:** Lista todas as avaliações de um produto com média de notas
+- **Autenticação:** Não requerida
+
+**cURL:**
+```bash
+curl --location 'http://localhost:8765/reviews/1?page=0&size=10'
+```
+
+### 2. Obter Avaliação do Usuário
+- **Método HTTP:** GET
+- **URL:** `/ws/reviews/by-user/{productId}`
+- **Descrição:** Obtém a avaliação do usuário autenticado para um produto específico
+- **Autenticação:** Requerida (Bearer Token)
+
+**cURL:**
+```bash
+curl --location 'http://localhost:8765/ws/reviews/by-user/1' \
+  --header "Authorization: Bearer {JWT_TOKEN}"
+```
+### 3. Criar Avaliação
+- **Método HTTP:** POST
+- **URL:** `/ws/reviews/{productId}`
+- **Descrição:** Cria uma nova avaliação para um produto
+- **Autenticação:** Requerida (Bearer Token)
+
+**cURL:**
+```bash
+curl --location 'http://localhost:8765/ws/reviews/1' \
+--header 'Content-Type: application/json' \
+--header 'Authorization:  Bearer {JWT_TOKEN}' \
+--data '{
+    "grade": 5,
+    "title": "Excelente livro",
+    "comment": "Uma obra-prima da literatura"
+}'
+```
+
+### 4. Atualizar Avaliação
+- **Método HTTP:** PUT
+- **URL:** `/ws/reviews/{productId}`
+- **Descrição:** Atualiza uma avaliação existente do usuário autenticado
+- **Autenticação:** Requerida (Bearer Token)
+
+**cURL:**
+```bash
+curl --location --request PUT 'http://localhost:8765/ws/reviews/1' \
+--header 'Content-Type: application/json' \
+--header 'Authorization:  Bearer {JWT_TOKEN}' \
+--data '{
+    "grade": 4,
+    "title": "Bom livro",
+    "comment": "Uma boa obra da literatura"
+}'
+```
+
+### 5. Deletar Avaliação
+- **Método HTTP:** DELETE
+- **URL:** `/ws/reviews/{productId}`
+- **Descrição:** Remove a avaliação do usuário autenticado para um produto
+- **Autenticação:** Requerida (Bearer Token)
+
+**cURL:**
+```bash
+curl --location --request DELETE 'http://localhost:8765/ws/reviews/1' \
+--header 'Authorization: Bearer {JWT_TOKEN}'
+```
